@@ -29,17 +29,17 @@ I build practical data projects using **Python**, **Statistics**, machine learni
 
 ## Featured Projects
 
-### Live AQI Forecasting for Indian Cities
+### [Live AQI Forecasting for Indian Cities](https://github.com/suhanieng31/live-aqi-forecasting-indian-cities)
 Forecasted next-day PM2.5 for Delhi, Lucknow, Kolkata, Mumbai, Bengaluru and Chennai using live Open-Meteo/CAMS data. Built leakage-safe lag, rolling, weather and seasonal features, compared models using a time-based test split, and achieved **MAE 9.58** with Ridge Regression.
 
 **Tools:** **Python**, pandas, NumPy, scikit-learn, Matplotlib, **Power BI**
 
-### Forbes Global Business Analysis Dashboard
+### [Forbes Global Business Analysis Dashboard](https://github.com/suhanieng31/forbes-global-business-analysis)
 Analysed **2,000 Forbes companies** using SQL and Tableau. Compared the top companies by sales, profit and market value, and explored how headquarters are distributed globally.
 
 **Tools:** SQL, Tableau, Excel
 
-### IBM HR Analytics: Employee Attrition Analysis
+### [IBM HR Analytics: Employee Attrition Analysis](https://github.com/suhanieng31/hr-employee-attrition-analysis)
 Analysed **1,470 employees** to understand why employees leave. Found that overtime, lower monthly income, younger age, shorter tenure and lower job satisfaction are associated with higher attrition, and translated the findings into HR retention recommendations.
 
 **Tools:** **Python**, pandas, Matplotlib, Seaborn
