@@ -27,7 +27,10 @@ A SQL and Tableau project on 2,000 Forbes companies. I compared companies by sal
 ### [IBM HR Employee Attrition Analysis](https://github.com/suhanieng31/hr-employee-attrition-analysis)
 I explored data for 1,470 employees to see how overtime, income, age, tenure and job satisfaction relate to attrition. Overtime showed one of the clearest differences in the data.
 
-## Certification
+## Certifications
+
+**Machine Learning with Python — IBM Cognitive Class**  
+Completed in December 2026. I practised supervised and unsupervised learning, regression, classification, clustering and model evaluation using Python. [View certificate](certifications/ibm-machine-learning-with-python.pdf) · [Verify credential](https://courses.cognitiveclass.ai/certificates/37044634be1d48419d66e3c5efda7527)
 
 **Deloitte Data Analytics Job Simulation — Forage**  
 Completed in May 2026. The simulation included practical tasks in data analysis and forensic technology.
